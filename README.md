@@ -36,7 +36,7 @@ Open `index.html` in a browser. It is built for a phone-sized screen, so it look
 You build and sign it yourself. You need a JDK and the Android SDK command-line tools (build-tools 35, platform android-35), plus your own keystore:
 
 ```sh
-ANDROID_SDK=/path/to/sdk KEYSTORE=/path/to/your.jks KS_PASS=your-password android/build.sh
+ANDROID_SDK=/path/to/sdk KEYSTORE=/path/to/your.jks KS_PASS=your-password sh android/build.sh
 ```
 
 The result is `android/BURN.apk`. Install it over an older build only if it was signed with the same keystore and has a higher `versionCode` in `android/AndroidManifest.xml`. No keystore or APK is committed here.
